@@ -1,0 +1,9 @@
+packages:
+  - 'packages/*'
+  - 'apps/*'
+allowBuilds:
+  canvas: true
+  esbuild: true
+  protobufjs: true
+  puppeteer: true
+  unrs-resolver: false

@@ -1,0 +1,277 @@
+{
+  "websiteId": 4590,
+  "generatedAt": "2026-10-01T04:41:02.852Z",
+  "engagements": [
+    {
+      "muteId": 6691,
+      "alertRuleId": "daily_pmax_v1",
+      "alertLabel": "Inefficient PMax",
+      "entityId": "site_4590_pmax_inefficient",
+      "entityName": "Daniel House Club — Inefficient PMax Spend",
+      "slackChannelId": "C063V0MLTT5",
+      "slackChannelKind": "client",
+      "slackMessageTs": "1790748307.035569",
+      "firedAt": "2026-09-30T06:05:07.000Z",
+      "triangle": true,
+      "replyClass": "monitoring",
+      "replyCount": 1,
+      "replySnippets": [
+        "Monitoring."
+      ],
+      "replyFetchStatus": "ok",
+      "changeCount": 0,
+      "changeCountAll": 0,
+      "changeWindowDays": 7,
+      "changeSamples": [],
+      "campaignOverlap": []
+    },
+    {
+      "muteId": 24414,
+      "alertRuleId": "weekly_cpc_data_quality_v1",
+      "alertLabel": "CPC Data Quality",
+      "entityId": "site_4590_cpc_data_quality",
+      "entityName": "Daniel House Club — CPC data quality flags",
+      "slackChannelId": "C0AS8GT28C8",
+      "slackChannelKind": "uat",
+      "slackMessageTs": "1789973104.283999",
+      "firedAt": "2026-09-21T06:45:04.000Z",
+      "triangle": true,
+      "replyClass": "no_reply",
+      "replyCount": 0,
+      "replySnippets": [],
+      "replyFetchStatus": "ok",
+      "changeCount": 7,
+      "changeCountAll": 8,
+      "changeWindowDays": 7,
+      "changeSamples": [
+        {
+          "changeDateTime": "2026-09-24T08:25:32.000Z",
+          "operationType": "UPDATE",
+          "resourceType": "CAMPAIGN",
+          "description": "Budget changed from $70.00 to $100.00",
+          "userEmail": "stephen@statbid.com",
+          "campaignId": "14477421240"
+        },
+        {
+          "changeDateTime": "2026-09-24T08:26:05.000Z",
+          "operationType": "UPDATE",
+          "resourceType": "CAMPAIGN",
+          "description": "Budget changed from $35.00 to $55.00",
+          "userEmail": "stephen@statbid.com",
+          "campaignId": "11571291539"
+        },
+        {
+          "changeDateTime": "2026-09-24T08:26:44.000Z",
+          "operationType": "UPDATE",
+          "resourceType": "CAMPAIGN",
+          "description": "Budget changed from $30.00 to $50.00",
+          "userEmail": "stephen@statbid.com",
+          "campaignId": "9181053727"
+        },
+        {
+          "changeDateTime": "2026-09-24T08:27:21.000Z",
+          "operationType": "UPDATE",
+          "resourceType": "CAMPAIGN",
+          "description": "Budget changed from $100.00 to $120.00",
+          "userEmail": "stephen@statbid.com",
+          "campaignId": "14477421240"
+        }
+      ],
+      "campaignOverlap": []
+    },
+    {
+      "muteId": 36276,
+      "alertRuleId": "pmax_platform_shift_v1",
+      "alertLabel": "PMax Platform Shift",
+      "entityId": "site_4590_pmax_platform_shift",
+      "entityName": "Daniel House Club — PMax Delivery Mix Shift",
+      "slackChannelId": "C0AS8GT28C8",
+      "slackChannelKind": "uat",
+      "slackMessageTs": "1788364809.158139",
+      "firedAt": "2026-09-02T16:00:09.000Z",
+      "triangle": true,
+      "replyClass": "no_reply",
+      "replyCount": 0,
+      "replySnippets": [],
+      "replyFetchStatus": "ok",
+      "changeCount": 8,
+      "changeCountAll": 8,
+      "changeWindowDays": 7,
+      "changeSamples": [
+        {
+          "changeDateTime": "2026-09-03T11:57:10.000Z",
+          "operationType": "UPDATE",
+          "resourceType": "CAMPAIGN",
+          "description": "Budget changed from $15.00 to $23.00",
+          "userEmail": "stephen@statbid.com",
+          "campaignId": null
+        },
+        {
+          "changeDateTime": "2026-09-03T11:57:25.000Z",
+          "operationType": "UPDATE",
+          "resourceType": "CAMPAIGN",
+          "description": "Budget changed from $60.00 to $90.00",
+          "userEmail": "stephen@statbid.com",
+          "campaignId": null
+        },
+        {
+          "changeDateTime": "2026-09-03T11:57:36.000Z",
+          "operationType": "UPDATE",
+          "resourceType": "CAMPAIGN",
+          "description": "Budget changed from $27.00 to $50.00",
+          "userEmail": "stephen@statbid.com",
+          "campaignId": null
+        },
+        {
+          "changeDateTime": "2026-09-03T11:57:52.000Z",
+          "operationType": "UPDATE",
+          "resourceType": "CAMPAIGN",
+          "description": "Budget changed from $25.00 to $50.00",
+          "userEmail": "stephen@statbid.com",
+          "campaignId": null
+        }
+      ],
+      "campaignOverlap": []
+    },
+    {
+      "muteId": 34147,
+      "alertRuleId": "daily_cvr_drop_v1",
+      "alertLabel": "CVR Drop",
+      "entityId": "site_4590_cvr_20914290207",
+      "entityName": "Daniel House Club — [SB] Tier Brand: Daniel House brand - US/CA",
+      "slackChannelId": "C063V0MLTT5",
+      "slackChannelKind": "client",
+      "slackMessageTs": "1787810405.796039",
+      "firedAt": "2026-08-27T06:00:05.000Z",
+      "triangle": true,
+      "replyClass": "monitoring",
+      "replyCount": 1,
+      "replySnippets": [
+        "No changes. Monitoring."
+      ],
+      "replyFetchStatus": "ok",
+      "changeCount": 7,
+      "changeCountAll": 7,
+      "changeWindowDays": 7,
+      "changeSamples": [
+        {
+          "changeDateTime": "2026-09-03T11:57:10.000Z",
+          "operationType": "UPDATE",
+          "resourceType": "CAMPAIGN",
+          "description": "Budget changed from $15.00 to $23.00",
+          "userEmail": "stephen@statbid.com",
+          "campaignId": null
+        },
+        {
+          "changeDateTime": "2026-09-03T11:57:25.000Z",
+          "operationType": "UPDATE",
+          "resourceType": "CAMPAIGN",
+          "description": "Budget changed from $60.00 to $90.00",
+          "userEmail": "stephen@statbid.com",
+          "campaignId": null
+        },
+        {
+          "changeDateTime": "2026-09-03T11:57:36.000Z",
+          "operationType": "UPDATE",
+          "resourceType": "CAMPAIGN",
+          "description": "Budget changed from $27.00 to $50.00",
+          "userEmail": "stephen@statbid.com",
+          "campaignId": null
+        },
+        {
+          "changeDateTime": "2026-09-03T11:57:52.000Z",
+          "operationType": "UPDATE",
+          "resourceType": "CAMPAIGN",
+          "description": "Budget changed from $25.00 to $50.00",
+          "userEmail": "stephen@statbid.com",
+          "campaignId": null
+        }
+      ],
+      "campaignOverlap": []
+    },
+    {
+      "muteId": 432,
+      "alertRuleId": "daily_cpc_spike_v1",
+      "alertLabel": "CPC Spike",
+      "entityId": "site_4590_cpc_data_quality",
+      "entityName": "Daniel House Club — CPC data quality flags",
+      "slackChannelId": "C0AS8GT28C8",
+      "slackChannelKind": "uat",
+      "slackMessageTs": "1777039512.363079",
+      "firedAt": "2026-04-24T14:05:12.000Z",
+      "triangle": true,
+      "replyClass": "no_reply",
+      "replyCount": 0,
+      "replySnippets": [],
+      "replyFetchStatus": "ok",
+      "changeCount": 1,
+      "changeCountAll": 1,
+      "changeWindowDays": 7,
+      "changeSamples": [
+        {
+          "changeDateTime": "2026-04-28T14:21:58.000Z",
+          "operationType": "UPDATE",
+          "resourceType": "AD_GROUP_CRITERION",
+          "description": "Fields updated: Status",
+          "userEmail": "stephen@statbid.com",
+          "campaignId": "23772892205"
+        }
+      ],
+      "campaignOverlap": []
+    },
+    {
+      "muteId": 11781,
+      "alertRuleId": "brand_search_underperforming",
+      "alertLabel": "Brand Search Underperforming",
+      "entityId": "site_4590_brand_20914290207",
+      "entityName": "Daniel House Club — [SB] Tier Brand: Daniel House brand - US/CA",
+      "slackChannelId": "C0AS8GT28C8",
+      "slackChannelKind": "uat",
+      "slackMessageTs": "1780641621.976029",
+      "firedAt": "2026-06-05T06:40:21.000Z",
+      "triangle": false,
+      "replyClass": "no_reply",
+      "replyCount": 0,
+      "replySnippets": [],
+      "replyFetchStatus": "ok",
+      "changeCount": 4,
+      "changeCountAll": 4,
+      "changeWindowDays": 7,
+      "changeSamples": [
+        {
+          "changeDateTime": "2026-06-05T13:20:32.000Z",
+          "operationType": "UPDATE",
+          "resourceType": "AD_GROUP_CRITERION",
+          "description": "Fields updated: Status",
+          "userEmail": "stephen@statbid.com",
+          "campaignId": "23749381323"
+        },
+        {
+          "changeDateTime": "2026-06-05T13:20:49.000Z",
+          "operationType": "UPDATE",
+          "resourceType": "CAMPAIGN",
+          "description": "Budget changed from $18.00 to $28.00",
+          "userEmail": "stephen@statbid.com",
+          "campaignId": "13273109222"
+        },
+        {
+          "changeDateTime": "2026-06-05T13:24:27.000Z",
+          "operationType": "UPDATE",
+          "resourceType": "CAMPAIGN",
+          "description": "Budget changed from $55.00 to $105.00",
+          "userEmail": "stephen@statbid.com",
+          "campaignId": "9181053727"
+        },
+        {
+          "changeDateTime": "2026-06-05T13:24:36.000Z",
+          "operationType": "UPDATE",
+          "resourceType": "CAMPAIGN",
+          "description": "Budget changed from $75.00 to $25.00",
+          "userEmail": "stephen@statbid.com",
+          "campaignId": "14477421240"
+        }
+      ],
+      "campaignOverlap": []
+    }
+  ]
+}

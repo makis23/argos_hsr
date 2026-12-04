@@ -1,0 +1,10 @@
+// packages/tsconfig/tsconfig.json
+
+{
+    "extends": "./base.json",
+    "compilerOptions": {
+      "outDir": "./dist"
+    },
+    "include": ["base.json", "node.json", "react.json"],
+    "exclude": ["node_modules", "dist"]
+  }

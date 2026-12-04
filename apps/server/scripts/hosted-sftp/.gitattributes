@@ -1,0 +1,4 @@
+# apps/server/scripts/hosted-sftp/.gitattributes
+# These files run on Linux (Cloud Shell / the SFTP VM); CRLF would break them.
+*.sh   text eol=lf
+*.tmpl text eol=lf

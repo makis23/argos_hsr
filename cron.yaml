@@ -1,0 +1,220 @@
+cron:
+
+
+- description: "Budget Checker Configuration - enhanced version with CPS integration - runs daily at 9:30 AM"
+  url: /api/jobs/budget-checker-config
+  schedule: every day 09:30
+  timezone: America/Los_Angeles
+
+- description: "Daily COS v3 - Rolling 30-day COS monitoring with Google Ads and Bing integration - runs daily at 10 AM"
+  url: /api/jobs/daily-cos-v3
+  schedule: every day 10:00
+  timezone: America/Los_Angeles
+
+- description: "Email Reporting - runs every 30 minutes"
+  url: /api/jobs/email-reporting
+  schedule: every 30 minutes from 00:00 to 23:30
+  timezone: America/Los_Angeles
+
+- description: "Monday.com Daily Snapshot - saves status averages for trend tracking - runs daily at 12 PM UTC"
+  url: /api/jobs/monday-snapshot
+  schedule: every day 09:00
+  timezone: UTC
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+- description: "Google Ads Billing Payment Alert "
+  url: /api/jobs/billing-payment-google
+  schedule: every day 04:40
+  timezone: UTC
+- description: "Google Ads Policy Disapprovals Alert"
+  url: /api/jobs/active-ads-policy-disapprovals
+  schedule: every day 04:45
+  timezone: UTC
+- description: "GMC Product Disapprovals Alert"
+  url: /api/jobs/merchant-center-product-disapprovals
+  schedule: every day 20:00
+  timezone: UTC
+- description: "High spend risk non-brand alert"
+  url: /api/jobs/high-spend-risk-nonbrand
+  schedule: every day 05:03
+  timezone: UTC
+- description: "High percentage limited products alert (GMC)  "
+  url: /api/jobs/alert-high-percentage-limited-products
+  schedule: every monday 05:00
+  timezone: UTC
+- description: "Google Ads Account Policy Warning Check  "
+  url: /api/jobs/account-policy-warning
+  schedule: every day 05:05
+  timezone: UTC
+- description: "Google Ads Campaign Without Negative List Check  "
+  url: /api/jobs/campaign-without-negative-list-google
+  schedule: every day 05:10
+  timezone: UTC
+- description: "GMC Account Warning Check  "
+  url: /api/jobs/gmc-account-warning
+  schedule: every day 05:15
+  timezone: UTC
+- description: "Zero impressions alert  "
+  url: /api/jobs/alert-dropped-to-zero
+  schedule: every hour
+  timezone: UTC
+- description: "Attribution Model Mismatch Google Alert  "
+  url: /api/jobs/attribution-model-mismatch-google
+  schedule: every monday 05:25
+  timezone: UTC
+- description: "Missing Negative Lists Google Alert  "
+  url: /api/jobs/missing-negative-lists-google
+  schedule: every monday 05:30
+  timezone: UTC
+- description: "Missing Required Campaign Types Alert  "
+  url: /api/jobs/missing-required-campaign-types
+  schedule: every monday 05:35
+  timezone: UTC
+- description: "Shopping Campaign Without Feed Alert  "
+  url: /api/jobs/shopping-campaign-without-feed
+  schedule: every day 05:40
+  timezone: UTC
+- description: "Daily CPC Spike Alert  "
+  url: /api/jobs/daily-cpc-spike-v1
+  schedule: every monday 05:45
+  timezone: UTC
+- description: "Elevated Spend Alert  "
+  url: /api/jobs/elevated-spend
+  schedule: every day 05:50
+  timezone: UTC
+- description: "Product Groupings With No Eligible Products (ALT-029) - shard 1 of 4, writes Argos V2 issues, no Slack"
+  url: /api/jobs/empty-product-grouping?shard=0&of=4
+  schedule: every day 05:20
+  timezone: UTC
+- description: "Product Groupings With No Eligible Products (ALT-029) - shard 2 of 4, writes Argos V2 issues, no Slack"
+  url: /api/jobs/empty-product-grouping?shard=1&of=4
+  schedule: every day 05:55
+  timezone: UTC
+- description: "Product Groupings With No Eligible Products (ALT-029) - shard 3 of 4, writes Argos V2 issues, no Slack"
+  url: /api/jobs/empty-product-grouping?shard=2&of=4
+  schedule: every day 06:15
+  timezone: UTC
+- description: "Product Groupings With No Eligible Products (ALT-029) - shard 4 of 4, writes Argos V2 issues, no Slack"
+  url: /api/jobs/empty-product-grouping?shard=3&of=4
+  schedule: every day 06:50
+  timezone: UTC
+- description: "Conversion Rate Drop Alert  "
+  url: /api/jobs/daily-cvr-drop-v1
+  schedule: every day 06:00
+  timezone: UTC
+- description: "Inefficient PMAX Spend Alert  "
+  url: /api/jobs/daily-pmax-v1
+  schedule: every day 06:05
+  timezone: UTC
+- description: "Budget Constrained Alert  "
+  url: /api/jobs/budget-constrained
+  schedule: every day 06:10
+  timezone: UTC
+- description: "High Budget Ratio Alert  "
+  url: /api/jobs/high-budget-ratio
+  schedule: every monday 09:00
+  timezone: America/Los_Angeles
+- description: "Brand Terms in Non-Brand Campaigns (weekly Monday morning Pacific ≈ 19:00 Greece)"
+  url: /api/jobs/brand-terms-nonbrand
+  schedule: every monday 09:05
+  timezone: America/Los_Angeles
+  retry_parameters:
+    job_retry_limit: 0
+- description: "Conflicting Negative Keywords Google Alert  "
+  url: /api/jobs/conflicting-negative-keywords-google
+  schedule: every monday 06:20
+  timezone: UTC
+- description: "Microsoft Ads Billing & Payment Check  "
+  url: /api/jobs/billing-payment-microsoft
+  schedule: every day 06:25
+  timezone: UTC
+- description: "Microsoft Ads Missing Required Negative Lists Check   "
+  url: /api/jobs/missing-negative-lists-microsoft
+  schedule: every monday 06:30
+  timezone: UTC
+- description: "Microsoft Ads Campaign Without Negative List Check   "
+  url: /api/jobs/campaign-without-negative-list-microsoft
+  schedule: every day 06:35
+  timezone: UTC
+- description: "Brand Search Underperforming Check   "
+  url: /api/jobs/brand-search-underperforming
+  schedule: every monday 06:40
+  timezone: UTC
+
+
+
+
+- description: "CPC Data Quality Check  "
+  url: /api/jobs/weekly-cpc-data-quality-v1
+  schedule: every day 06:45
+  timezone: UTC
+
+
+
+
+
+- description: "duplicate-reporting-label"
+  url: /api/jobs/duplicate-reporting-label
+  schedule: every day 07:00
+  timezone: UTC
+
+
+
+- description: "Shopify token refresh - keeps expiring offline access tokens alive (60-min lifetime) for all installed stores"
+  url: /api/jobs/shopify-token-refresh
+  schedule: every 30 minutes
+  timezone: UTC
+
+- description: "Time submission reminders - Fri/Sun 19:00 in each member timezone (hourly probe); Sunday escalates to Time admins (#834)"
+  url: /api/jobs/time-submission-reminders
+  schedule: every 1 hours
+  timezone: UTC
+
+- description: "PMax Delivery Mix Shift Alert - detects shifts in PMax delivery across networks - runs daily at 9 AM Pacific"
+  url: /api/jobs/pmax-platform-shift
+  schedule: every day 09:00
+  timezone: America/Los_Angeles
+
+
+
+
+- description: "Campaign Not Serving Alert (ALT-030) - enabled campaigns with no enabled serving path - morning run"
+  url: /api/jobs/campaign-not-serving
+  schedule: every day 09:10
+  timezone: America/Los_Angeles
+- description: "Campaign Not Serving Alert (ALT-030) - afternoon run, catches faults created during morning account work"
+  url: /api/jobs/campaign-not-serving
+  schedule: every day 14:00
+  timezone: America/Los_Angeles
+
+- description: "Permission Change Digest - daily summary of Argos permission changes to permissions admins"
+  url: /api/jobs/permission-change-digest
+  schedule: every day 08:00
+  timezone: America/Los_Angeles

@@ -1,0 +1,26 @@
+{
+  // apps/server/tsconfig.check.json
+  //
+  // Typecheck-only config. tsconfig.json excludes src/**/*.test.ts and includes
+  // only ./src, so test files and scripts/ are typechecked by no step in the
+  // normal workflow — and vitest transpiles without typechecking. This config
+  // covers both, emits nothing, and changes no build output.
+  //
+  //   pnpm --filter @argos/server typecheck
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "noEmit": true,
+    // Widened from ./src to the monorepo root so both scripts/ and the
+    // @argos/types sources that `paths` resolves to are inside it. tsc validates
+    // rootDir containment whenever the option is set, even under noEmit;
+    // widening it is harmless because nothing is emitted, and tsconfig.json
+    // keeps ./src for the real build.
+    "rootDir": "../..",
+    "composite": false,
+    "declaration": false,
+    "declarationMap": false,
+    "tsBuildInfoFile": null
+  },
+  "include": ["./src/**/*", "./scripts/**/*"],
+  "exclude": ["node_modules", "dist"]
+}

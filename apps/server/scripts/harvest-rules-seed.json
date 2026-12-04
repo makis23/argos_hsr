@@ -1,0 +1,382 @@
+[
+  {
+    "id": 1,
+    "scope": "external_client",
+    "legacyProject": "Comms & Project Management",
+    "legacyTask": "Calls",
+    "categoryCode": "client_success_management",
+    "confidence": "high",
+    "ruleSummary": "Client calls map to Client Success Management.",
+    "isActive": true
+  },
+  {
+    "id": 2,
+    "scope": "external_client",
+    "legacyProject": "Comms & Project Management",
+    "legacyTask": "Onboarding / Offboarding",
+    "categoryCode": "client_offboarding",
+    "confidence": "high",
+    "ruleSummary": "The note identifies onboarding or offboarding.",
+    "isActive": true
+  },
+  {
+    "id": 3,
+    "scope": "external_client",
+    "legacyProject": "Comms & Project Management",
+    "legacyTask": "Prep",
+    "categoryCode": null,
+    "confidence": "low",
+    "ruleSummary": "Legacy Prep includes reporting, communication, development, migration, and outreach; the note must determine the module.",
+    "isActive": true
+  },
+  {
+    "id": 4,
+    "scope": "external_client",
+    "legacyProject": "Consulting",
+    "legacyTask": "Consulting",
+    "categoryCode": "client_success_management",
+    "confidence": "low",
+    "ruleSummary": "Consulting is provisionally mapped to strategic guidance in Client Success Management; review the note for another affected module.",
+    "isActive": true
+  },
+  {
+    "id": 5,
+    "scope": "external_client",
+    "legacyProject": "SEM",
+    "legacyTask": "SEM / Feed Management Tasks",
+    "categoryCode": null,
+    "confidence": "low",
+    "ruleSummary": "The combined SEM/feed task has no note and requires review. No feed terms were found, so the combined legacy task maps to SEM. Feed-related note maps the combined SEM/feed task to Product Data Management.",
+    "isActive": true
+  },
+  {
+    "id": 6,
+    "scope": "external_client",
+    "legacyProject": "SEO",
+    "legacyTask": "SEO / Content",
+    "categoryCode": "seo_module",
+    "confidence": "high",
+    "ruleSummary": "Legacy SEO work maps directly to the SEO Module.",
+    "isActive": true
+  },
+  {
+    "id": 7,
+    "scope": "poolaroo",
+    "legacyProject": "Poolaroo",
+    "legacyTask": "Bookkeeping",
+    "categoryCode": "finance_accounting",
+    "confidence": "high",
+    "ruleSummary": "Poolaroo bookkeeping maps to Finance & Accounting while billability derives from the Poolaroo entity.",
+    "isActive": true
+  },
+  {
+    "id": 8,
+    "scope": "poolaroo",
+    "legacyProject": "Poolaroo",
+    "legacyTask": "Operations",
+    "categoryCode": null,
+    "confidence": "low",
+    "ruleSummary": "Poolaroo Operations spans client success, product data, SEM, and store operations; the suggestion was inferred from the note.",
+    "isActive": true
+  },
+  {
+    "id": 9,
+    "scope": "poolaroo",
+    "legacyProject": "Poolaroo",
+    "legacyTask": "SEO / Content",
+    "categoryCode": "seo_module",
+    "confidence": "high",
+    "ruleSummary": "Legacy SEO work maps directly to the SEO Module.",
+    "isActive": true
+  },
+  {
+    "id": 10,
+    "scope": "poolaroo",
+    "legacyProject": "Poolaroo",
+    "legacyTask": "Software Development",
+    "categoryCode": "ecommerce_operations",
+    "confidence": "low",
+    "ruleSummary": "The legacy entries have no notes; confirm whether the work changed the Poolaroo store or produced reusable StatBid software.",
+    "isActive": true
+  },
+  {
+    "id": 11,
+    "scope": "poolaroo",
+    "legacyProject": "SEM",
+    "legacyTask": "SEM / Feed Management Tasks",
+    "categoryCode": "sem_module",
+    "confidence": "low",
+    "ruleSummary": "The combined SEM/feed task has no note and requires review.",
+    "isActive": true
+  },
+  {
+    "id": 12,
+    "scope": "poolaroo",
+    "legacyProject": "SEO",
+    "legacyTask": "SEO / Content",
+    "categoryCode": "seo_module",
+    "confidence": "high",
+    "ruleSummary": "Legacy SEO work maps directly to the SEO Module.",
+    "isActive": true
+  },
+  {
+    "id": 13,
+    "scope": "statbid_internal",
+    "legacyProject": "Accounting (financial tracking and reporting tasks)",
+    "legacyTask": "Bookkeeping",
+    "categoryCode": "finance_accounting",
+    "confidence": "high",
+    "ruleSummary": "Legacy Accounting work maps directly to Finance & Accounting.",
+    "isActive": true
+  },
+  {
+    "id": 14,
+    "scope": "statbid_internal",
+    "legacyProject": "Accounting (financial tracking and reporting tasks)",
+    "legacyTask": "Financial Planning",
+    "categoryCode": "finance_accounting",
+    "confidence": "high",
+    "ruleSummary": "Legacy Accounting work maps directly to Finance & Accounting.",
+    "isActive": true
+  },
+  {
+    "id": 15,
+    "scope": "statbid_internal",
+    "legacyProject": "Comms & Project Management",
+    "legacyTask": "Calls",
+    "categoryCode": null,
+    "confidence": "low",
+    "ruleSummary": "StatBid-level communication and prep may support different modules; use the note to identify the affected module.",
+    "isActive": true
+  },
+  {
+    "id": 16,
+    "scope": "statbid_internal",
+    "legacyProject": "Comms & Project Management",
+    "legacyTask": "Prep",
+    "categoryCode": "client_success_management",
+    "confidence": "low",
+    "ruleSummary": "StatBid-level communication and prep may support different modules; use the note to identify the affected module.",
+    "isActive": true
+  },
+  {
+    "id": 17,
+    "scope": "statbid_internal",
+    "legacyProject": "Focus Time (for deep, uninterrupted work on a project or task)",
+    "legacyTask": "Business Development",
+    "categoryCode": "business_development",
+    "confidence": "high",
+    "ruleSummary": "Legacy Business Development maps directly to Business Development.",
+    "isActive": true
+  },
+  {
+    "id": 18,
+    "scope": "statbid_internal",
+    "legacyProject": "Focus Time (for deep, uninterrupted work on a project or task)",
+    "legacyTask": "Financial Planning",
+    "categoryCode": "finance_accounting",
+    "confidence": "high",
+    "ruleSummary": "Legacy Financial Planning maps directly to Finance & Accounting.",
+    "isActive": true
+  },
+  {
+    "id": 19,
+    "scope": "statbid_internal",
+    "legacyProject": "Focus Time (for deep, uninterrupted work on a project or task)",
+    "legacyTask": "Process Improvement",
+    "categoryCode": null,
+    "confidence": "low",
+    "ruleSummary": "The affected module cannot be determined reliably from the legacy category or note. The new model assigns this work to the affected module; the suggestion was inferred from the note.",
+    "isActive": true
+  },
+  {
+    "id": 20,
+    "scope": "statbid_internal",
+    "legacyProject": "Focus Time (for deep, uninterrupted work on a project or task)",
+    "legacyTask": "Product Management",
+    "categoryCode": "product_development",
+    "confidence": "high",
+    "ruleSummary": "Legacy Product Management maps directly to Product Development.",
+    "isActive": true
+  },
+  {
+    "id": 21,
+    "scope": "statbid_internal",
+    "legacyProject": "Focus Time (for deep, uninterrupted work on a project or task)",
+    "legacyTask": "R&D",
+    "categoryCode": "rnd",
+    "confidence": "high",
+    "ruleSummary": "Legacy R&D maps directly to R&D.",
+    "isActive": true
+  },
+  {
+    "id": 22,
+    "scope": "statbid_internal",
+    "legacyProject": "Focus Time (for deep, uninterrupted work on a project or task)",
+    "legacyTask": "Software Development",
+    "categoryCode": "product_development",
+    "confidence": "high",
+    "ruleSummary": "Legacy Software Development maps directly to Product Development.",
+    "isActive": true
+  },
+  {
+    "id": 23,
+    "scope": "statbid_internal",
+    "legacyProject": "Focus Time (for deep, uninterrupted work on a project or task)",
+    "legacyTask": "Strategic Planning & Execution",
+    "categoryCode": null,
+    "confidence": "low",
+    "ruleSummary": "The affected module cannot be determined reliably from the legacy category or note. The new model assigns this work to the affected module; the suggestion was inferred from the note.",
+    "isActive": true
+  },
+  {
+    "id": 24,
+    "scope": "statbid_internal",
+    "legacyProject": "Human Resources (employee management and personnel tasks)",
+    "legacyTask": "Administration",
+    "categoryCode": "team_success",
+    "confidence": "high",
+    "ruleSummary": "Non-leave HR work maps to Team Success.",
+    "isActive": true
+  },
+  {
+    "id": 25,
+    "scope": "statbid_internal",
+    "legacyProject": "Human Resources (employee management and personnel tasks)",
+    "legacyTask": "Coaching",
+    "categoryCode": "team_success",
+    "confidence": "high",
+    "ruleSummary": "Non-leave HR work maps to Team Success.",
+    "isActive": true
+  },
+  {
+    "id": 26,
+    "scope": "statbid_internal",
+    "legacyProject": "Human Resources (employee management and personnel tasks)",
+    "legacyTask": "Mental Health Day (MHD)",
+    "categoryCode": "mhd",
+    "confidence": "high",
+    "ruleSummary": "Legacy leave type maps directly to the preserved leave category.",
+    "isActive": true
+  },
+  {
+    "id": 27,
+    "scope": "statbid_internal",
+    "legacyProject": "Human Resources (employee management and personnel tasks)",
+    "legacyTask": "Paid Holiday",
+    "categoryCode": "paid_holiday",
+    "confidence": "high",
+    "ruleSummary": "Legacy leave type maps directly to the preserved leave category.",
+    "isActive": true
+  },
+  {
+    "id": 28,
+    "scope": "statbid_internal",
+    "legacyProject": "Human Resources (employee management and personnel tasks)",
+    "legacyTask": "Paid Time Off (PTO)",
+    "categoryCode": "pto",
+    "confidence": "high",
+    "ruleSummary": "Legacy leave type maps directly to the preserved leave category.",
+    "isActive": true
+  },
+  {
+    "id": 29,
+    "scope": "statbid_internal",
+    "legacyProject": "Human Resources (employee management and personnel tasks)",
+    "legacyTask": "Safe & Sick Time (S&S)",
+    "categoryCode": "safe_sick",
+    "confidence": "high",
+    "ruleSummary": "Legacy leave type maps directly to the preserved leave category.",
+    "isActive": true
+  },
+  {
+    "id": 30,
+    "scope": "statbid_internal",
+    "legacyProject": "Human Resources (employee management and personnel tasks)",
+    "legacyTask": "Volunteer Paid Time Off (VPTO)",
+    "categoryCode": "vpto",
+    "confidence": "high",
+    "ruleSummary": "Legacy leave type maps directly to the preserved leave category.",
+    "isActive": true
+  },
+  {
+    "id": 31,
+    "scope": "statbid_internal",
+    "legacyProject": "Information Technology (tasks under IT system and support)",
+    "legacyTask": "Software Maintenance",
+    "categoryCode": "technology",
+    "confidence": "high",
+    "ruleSummary": "Legacy IT work maps directly to Technology.",
+    "isActive": true
+  },
+  {
+    "id": 32,
+    "scope": "statbid_internal",
+    "legacyProject": "Operations (team management, support, coordination)",
+    "legacyTask": "Portfolio Wide Support Tasks",
+    "categoryCode": null,
+    "confidence": "low",
+    "ruleSummary": "The legacy Operations category spans modules; the suggestion was inferred from the note. Portfolio-wide work must be assigned to the module actually supported.",
+    "isActive": true
+  },
+  {
+    "id": 33,
+    "scope": "statbid_internal",
+    "legacyProject": "Operations (team management, support, coordination)",
+    "legacyTask": "Team Communication",
+    "categoryCode": null,
+    "confidence": "low",
+    "ruleSummary": "The legacy Operations category spans modules; Team Success is a default suggestion and requires review. The legacy Operations category spans modules; the suggestion was inferred from the note.",
+    "isActive": true
+  },
+  {
+    "id": 34,
+    "scope": "statbid_internal",
+    "legacyProject": "Operations (team management, support, coordination)",
+    "legacyTask": "Time Management",
+    "categoryCode": null,
+    "confidence": "low",
+    "ruleSummary": "The legacy Operations category spans modules; Team Success is a default suggestion and requires review. The legacy Operations category spans modules; the suggestion was inferred from the note.",
+    "isActive": true
+  },
+  {
+    "id": 35,
+    "scope": "statbid_internal",
+    "legacyProject": "Operations (team management, support, coordination)",
+    "legacyTask": "Training",
+    "categoryCode": null,
+    "confidence": "low",
+    "ruleSummary": "The legacy Operations category spans modules; the suggestion was inferred from the note. The legacy Operations category spans modules; Team Success is a default suggestion and requires review.",
+    "isActive": true
+  },
+  {
+    "id": 36,
+    "scope": "statbid_internal",
+    "legacyProject": "Sales & Marketing (sales strategies and marketing activities)",
+    "legacyTask": "Business Development",
+    "categoryCode": "business_development",
+    "confidence": "high",
+    "ruleSummary": "Legacy Sales & Marketing work maps to the Business Development input module.",
+    "isActive": true
+  },
+  {
+    "id": 37,
+    "scope": "statbid_internal",
+    "legacyProject": "Sales & Marketing (sales strategies and marketing activities)",
+    "legacyTask": "Content Development",
+    "categoryCode": "business_development",
+    "confidence": "high",
+    "ruleSummary": "Legacy Sales & Marketing work maps to the Business Development input module.",
+    "isActive": true
+  },
+  {
+    "id": 38,
+    "scope": "statbid_internal",
+    "legacyProject": "Sales & Marketing (sales strategies and marketing activities)",
+    "legacyTask": "Site Audit",
+    "categoryCode": "business_development",
+    "confidence": "high",
+    "ruleSummary": "Legacy Sales & Marketing work maps to the Business Development input module.",
+    "isActive": true
+  }
+]

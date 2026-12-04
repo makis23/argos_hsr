@@ -1,0 +1,146 @@
+runtime: nodejs20
+
+inbound_services:
+  - warmup
+
+vpc_access_connector:
+  name: "projects/argos-31415/locations/us-west2/connectors/argos-r-connector"
+
+env_variables:
+  NODE_ENV: "production"
+
+  # Database Configuration
+  ARGOS_DB_HOST: 
+  ARGOS_DB_USER: 
+  ARGOS_DB_PASSWORD: 
+  ARGOS_DB_NAME: "argos"
+  ARGOS_DB_PORT:
+
+  PORT: "8080"
+
+  R_API_URL: 
+  VITE_R_API_URL: 
+  
+
+
+
+
+
+
+
+  # OAuth Configuration
+  GOOGLE_OAUTH_CLIENT_ID: 
+  GOOGLE_OAUTH_CLIENT_SECRET: 
+  GOOGLE_OAUTH_CALLBACK_URL:
+  SESSION_SECRET: 
+    # list of allowed email domains
+  ALLOWED_EMAIL_DOMAINS:
+  VITE_ALLOWED_DOMAINS: 
+
+
+  # Google Ads API Configuration
+  GOOGLE_ADS_CLIENT_ID:
+  GOOGLE_ADS_CLIENT_SECRET: 
+  GOOGLE_ADS_DEVELOPER_TOKEN: 
+  GOOGLE_ADS_REFRESH_TOKEN: 
+  GOOGLE_ADS_CUSTOMER_ACCOUNT_ID: 
+  GOOGLE_ADS_LOGIN_CUSTOMER_ID: 
+  
+
+  # GCS Configuration
+  USE_GCS_STORAGE: 
+  GCS_BUCKET_NAME:
+
+
+
+  # Aqua QuickShip Live
+  AQUA_QUICKSHIP_CLIENT_ID: 
+  AQUA_QUICKSHIP_SECRET: 
+  AQUA_QUICKSHIP_BASE_URL: 
+  AQUA_QUICKSHIP_CUSTOMER_ID:
+  AQUA_QUICKSHIP_WAREHOUSE_ID:
+
+
+
+
+
+  # Stream Processing Configuration
+  STREAM_CHUNK_SIZE:
+  STREAM_MAX_MEMORY_MB: 
+  STREAM_PROGRESS_INTERVAL_MS:
+  STREAM_BUFFER_SIZE_MB:
+
+
+
+  # Storage Configuration
+  UPLOADS_DIR:
+  CACHE_DIR: 
+  DICT_PATH: 
+
+  CORS_ORIGIN:
+
+
+
+handlers:
+
+  #serve privacy policy without authentication 
+  - url: /privacy-policy
+    static_files: static/privacy-policy.html
+    upload: static/privacy-policy.html
+    secure: always
+    http_headers:
+      X-Content-Type-Options: nosniff
+      X-Frame-Options: DENY
+      Strict-Transport-Security: max-age=31536000; includeSubDomains
+
+  # API and Auth routes
+  - url: /api/.*
+    script: auto
+    secure: always
+
+  - url: /auth/.*
+    script: auto
+    secure: always
+
+  - url: /_ah/.*
+    script: auto
+    secure: always
+
+  - url: /health
+    script: auto
+    secure: always
+
+  # Static assets
+  - url: /assets/(.*\.(js|css))$
+    static_files: static/assets/\1
+    upload: static/assets/.*\.(js|css)$
+    secure: always
+
+  - url: /(.*\.(ico|png|jpg|svg))$
+    static_files: static/\1
+    upload: static/.*\.(ico|png|jpg|svg)$
+    secure: always
+
+  # All other routes -> SPA
+  - url: /.*
+    static_files: static/index.html
+    upload: static/index.html
+    secure: always
+
+
+beta_settings:
+  cloud_sql_instances: argos-31415:us-west2:argos-db
+  
+instance_class: F4
+
+automatic_scaling:
+  min_instances: 1
+  max_instances: 2
+  min_idle_instances: 1
+  max_concurrent_requests: 50
+  target_cpu_utilization: 0.75
+  target_throughput_utilization: 0.75
+
+# Network settings for session affinity
+network:
+  session_affinity: true

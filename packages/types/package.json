@@ -1,0 +1,28 @@
+
+{
+  "name": "@argos/types",
+  "version": "0.0.1",
+  "private": true,
+  "main": "./dist/cjs/index.js",
+  "types": "./dist/cjs/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/cjs/index.d.ts",
+      "import": "./dist/esm/index.js",
+      "require": "./dist/cjs/index.js"
+    }
+  },
+  "scripts": {
+    "build": "rimraf dist && tsc --build tsconfig.json && tsc --project tsconfig.esm.json && node scripts/postbuild.js",
+    "clean": "rimraf dist tsconfig.tsbuildinfo",
+    "dev": "tsc --watch"
+  },
+  "peerDependencies": {
+    "express": "^4.x"
+  },
+  "devDependencies": {
+    "@types/express": "^4.17.x",
+    "rimraf": "^5.0.1",
+    "typescript": "^5.0.0"
+  }
+}

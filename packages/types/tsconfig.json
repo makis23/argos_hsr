@@ -1,0 +1,15 @@
+
+{
+  "extends": "../tsconfig/base.json",
+  "compilerOptions": {
+    "composite": true,
+    "outDir": "./dist/cjs",
+    "rootDir": "./src",
+    "declaration": true,
+    "declarationMap": true,
+    "module": "CommonJS",
+    "moduleResolution": "Node"
+  },
+  "include": ["src/**/*"],
+  "exclude": ["node_modules", "dist"]
+}

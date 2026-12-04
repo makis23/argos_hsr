@@ -1,0 +1,7 @@
+__pycache__/
+*.pickle
+*.pyc
+# Client output folders (generated at runtime)
+*/csvs/
+*/reports/
+*/plots/
